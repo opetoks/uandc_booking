@@ -1,0 +1,308 @@
+[26-Jul-2025 13:24:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php:36
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php(53): Database->query('SELECT * FROM l...')
+#1 /home/uandcwhe/public_html/booking.uandcwheels.com/index.php(8): BookingSystem->getLocations()
+#2 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php on line 36
+[26-Jul-2025 13:25:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php:36
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php(53): Database->query('SELECT * FROM l...')
+#1 /home/uandcwhe/public_html/booking.uandcwheels.com/index.php(8): BookingSystem->getLocations()
+#2 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php on line 36
+[26-Jul-2025 13:28:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php:36
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php(53): Database->query('SELECT * FROM l...')
+#1 /home/uandcwhe/public_html/booking.uandcwheels.com/index.php(8): BookingSystem->getLocations()
+#2 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php on line 36
+[26-Jul-2025 13:28:45 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php:36
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php(53): Database->query('SELECT * FROM l...')
+#1 /home/uandcwhe/public_html/booking.uandcwheels.com/index.php(8): BookingSystem->getLocations()
+#2 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php on line 36
+[26-Jul-2025 13:30:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php:36
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php(53): Database->query('SELECT * FROM l...')
+#1 /home/uandcwhe/public_html/booking.uandcwheels.com/index.php(8): BookingSystem->getLocations()
+#2 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php on line 36
+[26-Jul-2025 13:33:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php:36
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php(53): Database->query('SELECT * FROM l...')
+#1 /home/uandcwhe/public_html/booking.uandcwheels.com/index.php(8): BookingSystem->getLocations()
+#2 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php on line 36
+[26-Jul-2025 13:33:39 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php:36
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php(53): Database->query('SELECT * FROM l...')
+#1 /home/uandcwhe/public_html/booking.uandcwheels.com/index.php(8): BookingSystem->getLocations()
+#2 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/database.php on line 36
+[26-Jul-2025 23:04:17 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[30-Jul-2025 16:17:30 UTC] PHP Warning:  Undefined variable $googleMapsKey in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[30-Jul-2025 16:17:30 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[30-Jul-2025 16:32:42 UTC] PHP Warning:  Undefined variable $googleMapsKey in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[30-Jul-2025 16:32:42 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[30-Jul-2025 16:37:37 UTC] PHP Warning:  Undefined variable $googleMapsKey in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[30-Jul-2025 16:37:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[30-Jul-2025 16:37:50 UTC] PHP Warning:  Undefined variable $googleMapsKey in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[30-Jul-2025 16:37:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/uandcwhe/public_html/booking.uandcwheels.com/search-gmap.php on line 40
+[31-Jul-2025 12:48:30 UTC] PHP Warning:  Undefined variable $auth in /home/uandcwhe/public_html/booking.uandcwheels.com/search.php on line 148
+[31-Jul-2025 12:48:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function isLoggedIn() on null in /home/uandcwhe/public_html/booking.uandcwheels.com/search.php:148
+Stack trace:
+#0 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/search.php on line 148
+[31-Jul-2025 13:44:07 UTC] Email Error: SMTP Error: Could not connect to SMTP host.
+[02-Aug-2025 06:41:22 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[05-Aug-2025 05:23:16 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[11-Aug-2025 20:26:52 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[11-Aug-2025 23:37:30 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[17-Sep-2025 15:36:40 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[17-Sep-2025 20:18:21 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[26-Sep-2025 16:13:33 UTC] Email Error: SMTP Error: Could not connect to SMTP host.
+[22-Oct-2025 02:51:35 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[29-Oct-2025 13:50:15 UTC] Email Error: SMTP Error: Could not connect to SMTP host.
+[03-Nov-2025 21:12:17 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[04-Nov-2025 05:06:52 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[08-Nov-2025 04:49:09 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[08-Nov-2025 04:49:10 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[13-Nov-2025 21:04:57 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[20-Nov-2025 01:41:52 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[03-Dec-2025 13:38:03 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[03-Dec-2025 13:38:03 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[03-Dec-2025 13:42:53 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[03-Dec-2025 13:43:18 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[03-Dec-2025 13:44:05 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[03-Dec-2025 13:44:08 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[20-Dec-2025 14:49:13 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[25-Dec-2025 12:01:52 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[25-Dec-2025 22:02:48 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[26-Dec-2025 13:15:52 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[03-Jan-2026 19:02:39 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[09-Jan-2026 19:26:09 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[12-Jan-2026 03:14:06 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[12-Jan-2026 18:56:18 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[20-Jan-2026 06:36:26 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[25-Jan-2026 19:09:34 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[28-Jan-2026 19:38:15 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[05-Feb-2026 13:22:21 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[14-Feb-2026 11:13:39 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[17-Feb-2026 22:03:29 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[24-Feb-2026 18:53:33 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[05-Mar-2026 19:00:53 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[06-Mar-2026 07:01:23 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[14-Mar-2026 11:50:40 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[14-Mar-2026 19:00:42 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[14-Mar-2026 23:06:21 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[22-Mar-2026 11:31:59 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[22-Mar-2026 21:19:53 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[23-Mar-2026 19:38:16 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[27-Mar-2026 14:50:57 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[27-Mar-2026 15:24:50 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[30-Mar-2026 19:39:07 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[31-Mar-2026 19:14:37 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[01-Apr-2026 19:22:53 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[09-Apr-2026 09:41:09 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
+[13-Apr-2026 10:42:40 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php:49
+Stack trace:
+#0 /home/uandcwhe/public_html/booking.uandcwheels.com/track.php(5): BookingSystem->__construct()
+#1 {main}
+  thrown in /home/uandcwhe/public_html/booking.uandcwheels.com/includes/functions.php on line 49
